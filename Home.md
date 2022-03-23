@@ -1,1 +1,7 @@
-Welcome to the istoreos-action wiki!
+欢迎来到 iStoreOS 固件区，这里记录一些开发测试人员需要用到的文档。
+
+## 需求
+
+## 关键遗留问题
+
+## 测试文档
