@@ -1,7 +1,7 @@
 ## 1. ipv6测试不通过  
    https://github.com/istoreos/istoreos/issues/1172
 ## 2. 不小心卸载了系统的插件/系统组件升级到不兼容版本/修复系统组件  
-  * 如果后台还能打开，istore还能用，那么从istore安装“SysTools工具集”（可以搜索SysTools），安装以后打开，选择“修复系统软件”，然后点击“执行”，完成以后会自动重启。
+  * 如果后台还能打开，istore还能用，那么从istore安装“系统便利工具”（可以搜索SysTools），安装以后打开，选择“修复系统软件”，然后点击“执行”，完成以后会自动重启。
   * 如果后台不能打开，或者istore无法使用，那么打开终端，执行：
     ```bash
     wget -O /tmp/reset_rom_pkgs.run https://github.com/linkease/openwrt-app-actions/raw/refs/heads/main/applications/luci-app-systools/root/usr/share/systools/reset_rom_pkgs.run && \
